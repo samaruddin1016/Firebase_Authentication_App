@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/home"
+            android:title="Home"
+            android:icon="@drawable/home_active"/>
+        <item
+            android:id="@+id/category"
+            android:title="Category"
+            android:icon="@drawable/category_active"/>
+
+    </group>
+    <group
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/logout"
+            android:title="Logut"
+            android:icon="@drawable/profile_active"/>
+
+    </group>
+
+</menu>
